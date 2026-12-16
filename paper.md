@@ -90,6 +90,16 @@ The author (Sadegh Karami Chofteh) has **fully reviewed, edited, and validated**
 **AI disclosure statement:**
 This project complies with the JOSS AI usage policy (2026 update). No AI tool was used to autonomously generate the core scientific contributions of this work.
 
+# Research impact statement
+
+Elen-k Health OS has the potential to significantly impact the scientific community by:
+
+1. **Democratizing scientific discovery:** Researchers in resource-constrained environments can now access a powerful law-discovery engine via a mobile-friendly web interface.
+2. **Accelerating drug discovery:** The platform's ability to discover interpretable laws from high-dimensional drug data (up to 1024D) can accelerate the identification of promising drug candidates.
+3. **Improving clinical decision-making:** The White-Box equations produced by the platform can be audited by physicians and regulators (e.g., FDA), enabling safer and more transparent clinical decisions.
+
+4. **Enabling reproducible research:** The separation of the open-source interface from proprietary external engines ensures that the platform remains fully reproducible even when the underlying algorithms are proprietary. This addresses a key concern in computational science: the need for transparent, auditable software.
+
 # Acknowledgements
 
 The author thanks the open-source community for the tools that made this project possible: Next.js, FastAPI, React, Tailwind CSS, Framer Motion, 3Dmol.js, and scikit-learn. Special thanks to the developers of PySR and SINDy for their foundational work in symbolic regression and sparse identification, which inspired the design of the Elen-t engine.
@@ -112,11 +122,3 @@ Elen-k Health OS is distributed under the MIT license.
 - **Repository:** https://github.com/sadegh6811-tech/elen-t8888
 - **Live Demo:** https://elen-k56.vercel.app
 - **Documentation:** `README.md`
-
-# Research impact statement
-
-Elen-k Health OS has the potential to significantly impact the scientific community by:
-
-1. **Democratizing scientific discovery:** Researchers in resource-constrained environments can now access a powerful law-discovery engine via a mobile-friendly web interface.
-2. **Accelerating drug discovery:** The platform's ability to discover interpretable laws from high-dimensional drug data (up to 1024D) can accelerate the identification of promising drug candidates.
-3. **Improving clinical decision-making:** The White-Box equations produced by the platform can be audited by physicians and regulators (e.g., FDA), enabling safer and more transparent clinical decisions.
