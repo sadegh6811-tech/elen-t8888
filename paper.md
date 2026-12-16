@@ -9,8 +9,12 @@ tags:
   - Law Discovery
 authors:
   - name: Sadegh Karami Chofteh
-    affiliation: Independent Researcher
+    affiliation: "1"
+affiliations:
+  - index: 1
+    name: Independent Researcher
 date: 16 November 2026
+bibliography: paper.bib
 ---
 
 # Summary
